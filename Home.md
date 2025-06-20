@@ -1,1 +1,1 @@
-# r2rml-service Documentation
+This is the _r2rml-service_ documentation and more generally a documentation of R2RML projects
