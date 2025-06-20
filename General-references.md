@@ -7,4 +7,6 @@
 
 ## Ontop
 
-*  [Ontop Github repository](https://github.com/ontop/ontop/releases)
+* [Official Website](https://ontop-vkg.org/)
+* [Ontop Github repository](https://github.com/ontop/ontop/releases)
+  * Also contains Protégé plugin
